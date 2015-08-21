@@ -5,6 +5,17 @@ Schemas if for the time being restricted to Json schemas.
 The description on Json schemas can be found on [http://json-schema.org/](http://json-schema.org/)
 
 ## Using
+To use a schema for a json file simply add `$schema` to your file
+
+Example:
+```
+{
+	"$schema" : "entity.schema.json"
+}
+```
+
+## Validation
+Validation of the schema will happen real time, and the errors and warnings will be shown in the margin of the document.
 
 ## Standard schemas
 There are three standad schemas in the editor
