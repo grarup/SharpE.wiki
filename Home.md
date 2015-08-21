@@ -1,5 +1,5 @@
 # Sharpe wiki
 
-* Settings
+* [Settings]()
 * Schemas
 * Templates
