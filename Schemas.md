@@ -1,5 +1,6 @@
 #Schemas
 Schemas if for the time being restricted to Json schemas.
+Test schemas and file can be found in [Test](https://github.com/grarup/SharpE/tree/master/Test)
 
 ## Description
 The description on Json schemas can be found on [http://json-schema.org/](http://json-schema.org/)
