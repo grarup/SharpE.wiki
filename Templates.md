@@ -1,13 +1,13 @@
-### Templates
+# Templates
 Templates a small scripts that when run create or change files.
 
-##Components
+## Components
 The templates are written in Json and consists of two parts parameters and commands
-#Parameter
+### Parameter
 Parameters can bee a string or a file.
 
-#Commands
-
+### Commands
+There are 5 types of commands 'copy file', 'create folder', 'replace in file', 'insert in file' and 'inject in json'
 
 ##Using
 To use a template right click on a folder in the project tree. Select the template from under 'New from template'
