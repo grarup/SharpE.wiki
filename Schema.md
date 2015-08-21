@@ -13,5 +13,5 @@ There are three standad schemas in the editor
 
 [quickschema.schema.json](https://github.com/grarup/SharpE/blob/master/Json/Resources/schema.schema.json)  this is almost the same as schema but is missing some parts to make it easier to do autocomplet 
 
-[template.schema.json]() this is the schema for templates. 
+[template.schema.json](https://github.com/grarup/SharpE/blob/master/SharpE/Resources/template.schema.json) this is the schema for templates. 
 
