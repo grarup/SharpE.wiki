@@ -3,6 +3,7 @@ Schemas if for the time being restricted to Json schemas.
 
 ## Description
 The description on Json schemas can be found on [http://json-schema.org/](http://json-schema.org/)
+Not all of the functions of schema is implemented as of today, but most.
 
 ## Using
 To use a schema for a json file simply add `$schema` to your file
