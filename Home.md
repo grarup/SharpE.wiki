@@ -2,4 +2,4 @@
 
 * [Settings](https://github.com/grarup/SharpE/wiki/Settings)
 * [Schemas](https://github.com/grarup/SharpE/wiki/Schemas)
-* Templates
+* [Templates](https://github.com/grarup/SharpE/wiki/Templates)
